@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>last one</title>
+    <!--same as before used the link for jquery-->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body{font-family: 'Times New Roman', Times, serif; padding: 0.2rem;}
+        input, button {display:block; margin: 0.5rem 0; padding: 0.7rem;}
+        .error{color: red; display:none;}
+    </style>
+</head>
+<body>
+    <h2>Contact Form</h2>
+    <form id="MyForm">
+        <input type="text" id="name" placeholder="Enter name">
+        <span class="error">Name rakhnai parcha la</span>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        $(document).ready(function(){
+            $("#MyForm").submit(function(e){
+                if($("#name").val()===""){
+                    $(".error").show();  // to show error if it is empty
+                    e.preventDefault(); // to stop it from submitting
+                } else {
+                    $(".error").hide();
+                    alert("Form submitted");
+                }
+            });
+        });
+    </script>
+</body>
+</html>

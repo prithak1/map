@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <meta charset="UTF-8">
+        <title>mob menu try</title>
+        <!--again used the link for jquery-->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body{font-family: Times, 'Times New Roman'; padding: 20px;}
+    #menu{display: none; background: #f4f4f4; padding: 10px;}
+    .menu-btn{float: right; padding: 0.5rem 1rem; background: #136364f8; color:rgb(108, 222, 222);}
+    a {display: block; margin: 0.3rem 0;}
+    </style>
+</head>
+<body>
+    <button class="menu-btn">☰ </button>
+    <div id ="menu">
+        <a href="#">Hm</a>
+        <a href="#">Hmm</a>
+        <a href="#">Hmmm</a>
+        <a href="#">Hmmmm</a>
+        
+    </div>
+    <script>
+        $(document).ready(function(){
+            $(".menu-btn").click(function(){  //this is for a smooth open close 
+                $("#menu").slideToggle();
+            });
+        });
+    </script>
+</body>
+</html>
